@@ -8,7 +8,7 @@ Aim: To perform basic Git operations.
 
 Student Details:
 
-Name: S K Thirupthika 
+Name: S K Thirupthika
 
 Register Number: URK24CS1269
 
@@ -31,4 +31,12 @@ Git Operations:
 8\. Merge
 
 Result: Git operations were successfully performed.
+
+Feature Update
+
+This content was added using a separate Git branch.
+
+Branch Name: feature-update
+
+Purpose: To demonstrate Git branching.
 
